@@ -1,0 +1,16 @@
+C:\Users\titan\RiderProjects\Snake\NumberGuessingGame\obj\Debug\net11.0\NumberGuessingGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\titan\RiderProjects\Snake\NumberGuessingGame\obj\Debug\net11.0\NumberGuessingGame.AssemblyInfoInputs.cache
+C:\Users\titan\RiderProjects\Snake\NumberGuessingGame\obj\Debug\net11.0\NumberGuessingGame.AssemblyInfo.cs
+C:\Users\titan\RiderProjects\Snake\NumberGuessingGame\obj\Debug\net11.0\NumberGuessingGame.csproj.CoreCompileInputs.cache
+C:\Users\titan\RiderProjects\Snake\NumberGuessingGame\bin\Debug\net11.0\NumberGuessingGame.exe
+C:\Users\titan\RiderProjects\Snake\NumberGuessingGame\bin\Debug\net11.0\NumberGuessingGame.deps.json
+C:\Users\titan\RiderProjects\Snake\NumberGuessingGame\bin\Debug\net11.0\NumberGuessingGame.runtimeconfig.json
+C:\Users\titan\RiderProjects\Snake\NumberGuessingGame\bin\Debug\net11.0\NumberGuessingGame.runtimeconfig.dev.json
+C:\Users\titan\RiderProjects\Snake\NumberGuessingGame\bin\Debug\net11.0\NumberGuessingGame.dll
+C:\Users\titan\RiderProjects\Snake\NumberGuessingGame\bin\Debug\net11.0\NumberGuessingGame.pdb
+C:\Users\titan\RiderProjects\Snake\NumberGuessingGame\obj\Debug\net11.0\NumberGuessingGame.dll
+C:\Users\titan\RiderProjects\Snake\NumberGuessingGame\obj\Debug\net11.0\refint\NumberGuessingGame.dll
+C:\Users\titan\RiderProjects\Snake\NumberGuessingGame\obj\Debug\net11.0\NumberGuessingGame.pdb
+C:\Users\titan\RiderProjects\Snake\NumberGuessingGame\obj\Debug\net11.0\NumberGuessingGame.genruntimeconfig.cache
+C:\Users\titan\RiderProjects\Snake\NumberGuessingGame\obj\Debug\net11.0\ref\NumberGuessingGame.dll
+C:\Users\titan\RiderProjects\Snake\NumberGuessingGame\obj\Debug\net11.0\NumberGu.C7F4E54F.Up2Date

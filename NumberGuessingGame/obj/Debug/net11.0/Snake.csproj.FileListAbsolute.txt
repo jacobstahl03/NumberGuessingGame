@@ -1,0 +1,16 @@
+C:\Users\titan\RiderProjects\Snake\Snake\bin\Debug\net11.0\Snake.exe
+C:\Users\titan\RiderProjects\Snake\Snake\bin\Debug\net11.0\Snake.deps.json
+C:\Users\titan\RiderProjects\Snake\Snake\bin\Debug\net11.0\Snake.runtimeconfig.json
+C:\Users\titan\RiderProjects\Snake\Snake\bin\Debug\net11.0\Snake.runtimeconfig.dev.json
+C:\Users\titan\RiderProjects\Snake\Snake\bin\Debug\net11.0\Snake.dll
+C:\Users\titan\RiderProjects\Snake\Snake\bin\Debug\net11.0\Snake.pdb
+C:\Users\titan\RiderProjects\Snake\Snake\obj\Debug\net11.0\Snake.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\titan\RiderProjects\Snake\Snake\obj\Debug\net11.0\Snake.AssemblyInfoInputs.cache
+C:\Users\titan\RiderProjects\Snake\Snake\obj\Debug\net11.0\Snake.AssemblyInfo.cs
+C:\Users\titan\RiderProjects\Snake\Snake\obj\Debug\net11.0\Snake.csproj.CoreCompileInputs.cache
+C:\Users\titan\RiderProjects\Snake\Snake\obj\Debug\net11.0\Snake.dll
+C:\Users\titan\RiderProjects\Snake\Snake\obj\Debug\net11.0\refint\Snake.dll
+C:\Users\titan\RiderProjects\Snake\Snake\obj\Debug\net11.0\Snake.pdb
+C:\Users\titan\RiderProjects\Snake\Snake\obj\Debug\net11.0\Snake.genruntimeconfig.cache
+C:\Users\titan\RiderProjects\Snake\Snake\obj\Debug\net11.0\ref\Snake.dll
+C:\Users\titan\RiderProjects\Snake\Snake\obj\Debug\net11.0\Snake.csproj.Up2Date
